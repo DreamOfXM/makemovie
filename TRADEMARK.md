@@ -1,8 +1,8 @@
 # Trademark
 
-The source code in this repository is licensed under Apache-2.0 — see [LICENSE](./LICENSE). That licence covers the code. It does not cover the name.
+The source code in this repository is licensed under the MIT + No Capture License (MITNC-1.1) — see [LICENSE](./LICENSE). That licence covers the code. It does not cover the name.
 
-The names **MakeMovie** and **makemovie**, and the MakeMovie logo, are marks of the project maintainer. Apache-2.0 grants you no right to use them.
+The names **MakeMovie** and **makemovie**, and the MakeMovie logo, are marks of the project maintainer. The MITNC-1.1 license grants you no right to use them.
 
 ## What you may do
 
