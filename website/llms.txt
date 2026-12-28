@@ -1,13 +1,13 @@
 # MakeMovie
 
-> MakeMovie is an open-source, self-hostable AI film and video production platform. You feed it source writing — a novel excerpt, a treatment, or a screenplay — and it returns a finished episode master: shooting script, shot breakdown, cast and prop references, first frames, video clips, character voices, score, subtitles, master file and a checksummed delivery manifest. Apache-2.0.
+> MakeMovie is an open-source, self-hostable AI film and video production platform. You feed it source writing — a novel excerpt, a treatment, or a screenplay — and it returns a finished episode master: shooting script, shot breakdown, cast and prop references, first frames, video clips, character voices, score, subtitles, master file and a checksummed delivery manifest. MITNC-1.1.
 
 ## What it is, precisely
 
-- [Repository](https://github.com/DreamOfXM/makemovie): Apache-2.0 source, pnpm monorepo, open issues.
+- [Repository](https://github.com/DreamOfXM/makemovie): MITNC-1.1 source, pnpm monorepo, open issues.
 - [Product page, English](https://dreamofxm.github.io/makemovie/): the page this file describes.
 - [Product page, 简体中文](https://dreamofxm.github.io/makemovie/zh/): the same page in Simplified Chinese.
-- [License](https://github.com/DreamOfXM/makemovie/blob/main/LICENSE): Apache-2.0.
+- [License](https://github.com/DreamOfXM/makemovie/blob/main/LICENSE): MITNC-1.1.
 - [Releases](https://github.com/DreamOfXM/makemovie/releases): current build and self-hosting assets.
 - [Architecture](https://github.com/DreamOfXM/makemovie/blob/main/ARCHITECTURE.md): how the stages fit together.
 - [Maintainer](https://github.com/DreamOfXM) — also on [X](https://x.com/DreamOfXM).

@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MakeMovie">
 <meta property="og:title" content="MakeMovie —— 从一页故事到一集可交付的成片">
-<meta property="og:description" content="可自托管的 AI 视频生产：原文进，可审计的成片出。花钱阶段前设审批闸门，每个产物带血缘，Apache-2.0。">
+<meta property="og:description" content="可自托管的 AI 视频生产：原文进，可审计的成片出。花钱阶段前设审批闸门，每个产物带血缘，MITNC-1.1。">
 <meta property="og:url" content="https://dreamofxm.github.io/makemovie/zh/">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
@@ -28,7 +28,7 @@
 <meta name="twitter:creator" content="@DreamOfXM">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="MakeMovie —— 从一页故事到一集可交付的成片">
-<meta name="twitter:description" content="可自托管的 AI 视频生产：原文进，可审计的成片出。花钱阶段前设审批闸门，每个产物带血缘，Apache-2.0。">
+<meta name="twitter:description" content="可自托管的 AI 视频生产：原文进，可审计的成片出。花钱阶段前设审批闸门，每个产物带血缘，MITNC-1.1。">
 <meta name="twitter:image" content="https://dreamofxm.github.io/makemovie/assets/og-image-zh.png">
 <meta name="twitter:image:alt" content="MakeMovie 制作台：左侧镜头列表，中间选中镜头的剧本，右侧它的首帧、片段与配音轨。">
 <link rel="alternate" hreflang="en" href="https://dreamofxm.github.io/makemovie/">
@@ -71,7 +71,7 @@
       "downloadUrl": "https://github.com/DreamOfXM/makemovie/releases",
       "softwareVersion": "0.2.2",
       "dateModified": "2026-10-26",
-      "license": "https://spdx.org/licenses/Apache-2.0.html",
+      "license": "https://github.com/the-shop/mitnc/blob/v1.1/LICENSE",
       "image": "https://dreamofxm.github.io/makemovie/assets/og-image-zh.png",
       "isAccessibleForFree": true,
       "offers": {
@@ -104,7 +104,7 @@
       "caption": "MakeMovie 制作台：左侧镜头清单与每镜产物状态点，中间是选中镜头的剧本字段，右侧是它的首帧、视频片段与配音轨。",
       "creditText": "DreamOfXM",
       "inLanguage": "zh-Hans",
-      "license": "https://spdx.org/licenses/Apache-2.0.html",
+      "license": "https://github.com/the-shop/mitnc/blob/v1.1/LICENSE",
       "copyrightNotice": "© 2026 DreamOfXM",
       "acquireLicensePage": "https://github.com/DreamOfXM/makemovie/blob/main/LICENSE",
       "creator": { "@id": "https://dreamofxm.github.io/makemovie/#organization" },
@@ -187,7 +187,7 @@
 <section class="hero">
   <div class="wash" aria-hidden="true"></div>
   <div class="wrap">
-    <span class="eyebrow"><span class="dot" aria-hidden="true"></span>免费 · 开源 · Apache-2.0</span>
+    <span class="eyebrow"><span class="dot" aria-hidden="true"></span>免费 · 源码可得 · MITNC-1.1</span>
     <h1>从一页故事，<br>到一集<span class="nb"><span class="thin">可交付</span>的成片。</span></h1>
     <p class="lead">MakeMovie 收取一段原文——小说节选、故事梗概或剧本——交回一集成片母版：拍摄剧本、分镜清单、角色与道具参考图、首帧、视频片段、角色配音、背景配乐床、字幕轨与交付清单。<strong>文字阶段自行接力。每一个要花钱的阶段都等一个按钮。</strong></p>
 
@@ -293,7 +293,7 @@
           <tr>
             <th scope="row" class="us">MakeMovie</th>
             <td class="us">小说节选、故事梗概或剧本</td>
-            <td class="us"><span class="yes">你自己的机器或服务器</span> —— Compose 栈，Apache-2.0</td>
+            <td class="us"><span class="yes">你自己的机器或服务器</span> —— Compose 栈，MITNC-1.1</td>
             <td class="us"><span class="yes">有</span> —— 内置在生产流程里</td>
             <td class="us"><span class="yes">有</span> —— 任务、提示词、模型与评分</td>
           </tr>
@@ -362,7 +362,7 @@
         <h3>MakeMovie</h3>
         <dl>
           <div><dt>你喂给它什么</dt><dd>小说节选、故事梗概或剧本</dd></div>
-          <div><dt>跑在哪里</dt><dd>你自己的机器或服务器 —— Compose 栈，Apache-2.0</dd></div>
+          <div><dt>跑在哪里</dt><dd>你自己的机器或服务器 —— Compose 栈，MITNC-1.1</dd></div>
           <div><dt>花费前的审批</dt><dd>有 —— 内置在生产流程里</dd></div>
           <div><dt>每个产物的血缘</dt><dd>有 —— 任务、提示词、模型与评分</dd></div>
         </dl>
@@ -650,7 +650,7 @@ pnpm dev                    # api :4010 · web :3010 · worker</code></pre>
           <svg class="ic chev" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
         <div class="faq-body">
           <p>那些产品围绕一次生成构建：你描述一个镜头，它把它交回来。形状上最接近的是 <a href="https://ltx.io/studio">LTX Studio</a>——它同样讲述一条从概念到成片的路径，并提供分镜板、时间线与声音设计——但你购买的基本单位仍然是「一次生成」。</p>
-          <p>MakeMovie 的基本单位是一集。它从你拥有的一段文字开始，把台词按分镜保存为结构化数据，每个阶段挡在你的审批之后，结束时交出的是一份母版、一条字幕轨、剪辑列表与带校验和的清单。它还可自托管、Apache-2.0，上面几家都不是。今天只需要一个好片段，去用生成器；需要四十个片段凑成一集连贯的、有人能签字的内容，那是它的用途。</p>
+          <p>MakeMovie 的基本单位是一集。它从你拥有的一段文字开始，把台词按分镜保存为结构化数据，每个阶段挡在你的审批之后，结束时交出的是一份母版、一条字幕轨、剪辑列表与带校验和的清单。它还可自托管、MITNC-1.1，上面几家都不是。今天只需要一个好片段，去用生成器；需要四十个片段凑成一集连贯的、有人能签字的内容，那是它的用途。</p>
         </div>
       </details>
 
@@ -708,7 +708,7 @@ pnpm dev                    # api :4010 · web :3010 · worker</code></pre>
 <section class="close-cta">
   <div class="wrap">
     <h2>装起来，或者和我们一起建它。</h2>
-    <p>一个仓库，Apache-2.0，没有付费档位，也没有托管版。这是一套还在生长的开源生产线——无论你热爱视频制作，还是热爱技术，都欢迎加入建设：提一个 issue 指出毛边，投一个 PR 把它修掉，或者写下你想要的工作流。目标只有一个：把它建成一套更友好、更灵活、能服务更多人的视频制作平台。</p>
+    <p>一个仓库，MITNC-1.1，没有付费档位，也没有托管版。这是一套还在生长的源码可得生产线——无论你热爱视频制作，还是热爱技术，都欢迎加入建设：提一个 issue 指出毛边，投一个 PR 把它修掉，或者写下你想要的工作流。目标只有一个：把它建成一套更友好、更灵活、能服务更多人的视频制作平台。</p>
     <p class="caveat">也要坦白一件事：受经费所限，本项目的测试还远谈不上彻底——真实模型、不同组合、各种边界，覆盖到的只是其中一部分。所以测试恰恰是最需要帮手的地方：用你自己的书跑一遍完整链路，换一个模型试试，拆一本长篇；撞见问题就提 issue，愿意的话顺手修掉再投个 PR。每一次这样的参与，都在替下一个人把路铺平。</p>
     <div class="cta-row">
       <a class="btn btn-primary" href="https://github.com/DreamOfXM/makemovie"><svg class="ic" aria-hidden="true" style="width:16px;height:16px"><use href="#i-star"/></svg>在 GitHub 上标星</a>
@@ -719,7 +719,7 @@ pnpm dev                    # api :4010 · web :3010 · worker</code></pre>
       <a href="https://github.com/DreamOfXM/makemovie/blob/main/ARCHITECTURE.md">架构</a>
       <a href="https://github.com/DreamOfXM/makemovie/blob/main/CONTRIBUTING.md">贡献</a>
       <a href="https://github.com/DreamOfXM/makemovie/blob/main/README.zh-CN.md">README</a>
-      <a href="https://github.com/DreamOfXM/makemovie/blob/main/LICENSE">Apache-2.0</a>
+      <a href="https://github.com/DreamOfXM/makemovie/blob/main/LICENSE">MITNC-1.1</a>
       <a href="https://dreamofxm.github.io/makemovie/llms.txt">llms.txt</a>
     </div>
   </div>
@@ -728,11 +728,11 @@ pnpm dev                    # api :4010 · web :3010 · worker</code></pre>
 
 <footer class="site">
   <div class="wrap cols">
-    <p>MakeMovie 是一个独立的开源项目。它与阿里云、字节跳动 / 火山方舟、快手、OpenAI、Google、Anthropic、LTX Studios、Runway、HeyGen、Pika，以及 MoneyPrinterTurbo、ShortGPT、NarratoAI 等被提及的开源项目之间没有任何隶属、背书或合作关系——这些名字出现在这里只是为了说明这套软件的不同之处，而对比表里的每一格都在 2026 年 10 月读过它们各自的公开页面。</p>
+    <p>MakeMovie 是一个独立的源码可得项目。它与阿里云、字节跳动 / 火山方舟、快手、OpenAI、Google、Anthropic、LTX Studios、Runway、HeyGen、Pika，以及 MoneyPrinterTurbo、ShortGPT、NarratoAI 等被提及的开源项目之间没有任何隶属、背书或合作关系——这些名字出现在这里只是为了说明这套软件的不同之处，而对比表里的每一格都在 2026 年 10 月读过它们各自的公开页面。</p>
     <div class="legal">
       <span>界面截图：本软件的本机实例。</span>
       <span>图标：<a href="https://lucide.dev" rel="nofollow">Lucide</a>（ISC）。</span>
-      <span>许可：<a href="https://github.com/DreamOfXM/makemovie/blob/main/LICENSE">Apache-2.0</a>。</span>
+      <span>许可：<a href="../LICENSE">MITNC-1.1</a>。</span>
     </div>
   </div>
 </footer>
